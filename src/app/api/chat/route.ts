@@ -1,8 +1,6 @@
 import { NextRequest } from "next/server";
 import { SYSTEM_PROMPT } from "@/lib/chatContext";
 
-export const runtime = "edge";
-
 type ChatMessage = { role: "user" | "assistant"; content: string };
 
 const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";

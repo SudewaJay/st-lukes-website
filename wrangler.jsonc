@@ -1,0 +1,16 @@
+// Cloudflare Workers hosting (OpenNext, https://opennext.js.org/cloudflare).
+// Deploy: npm run deploy:cloudflare   (see deploy-cloudflare.sh)
+// OPENROUTER_API_KEY is a Worker secret: npx wrangler secret put OPENROUTER_API_KEY
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stlukesmedilab",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": true,
+  "minify": true,
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "stlukesmedilab" }],
+  "images": { "binding": "IMAGES" },
+  "observability": { "enabled": true }
+}
