@@ -13,7 +13,7 @@
     { "pattern": "stlukesmedilab.com", "custom_domain": true }
   ],
   "minify": true,
-  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS", "html_handling": "none" },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "stlukesmedilab" }],
   "images": { "binding": "IMAGES" },
   "observability": { "enabled": true }
